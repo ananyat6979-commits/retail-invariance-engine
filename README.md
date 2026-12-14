@@ -1,18 +1,18 @@
 # Retail Invariance Engine (RIE)
 
-AI Audit Gate for Enterprise Retail Governance.
+Design proposal for a retail pricing audit gate.
 
 ## Overview
 
-Retail Invariance Engine is a governance-first AI system that detects statistical drift between ERP pricing systems and POS sales velocity using Jensen-Shannon Divergence (JSD).
+The proposed system uses Jensen-Shannon divergence (JSD) to measure drift between ERP pricing signals and point-of-sale sales velocity.
 
-When drift exceeds policy thresholds, the system locks pricing APIs and generates immutable audit logs.
+The proposed policy gate would restrict pricing updates when drift exceeds a threshold and record the decision in a tamper-evident audit log.
 
-## Core Capabilities
+## Proposed Capabilities
 
 - Distributional drift detection (JSD)
 - Policy-enforced API locking
-- Immutable audit trail
+- Tamper-evident audit trail
 - Amazon Bedrock narration layer
 - Cloud-native AWS deployment
 
@@ -26,4 +26,4 @@ AI for Retail, Commerce & Market Intelligence
 
 ## Status
 
-Prototype-ready submission for AWS AI for Bharat Hackathon.
+This repository contains [requirements](requirements.md) and an [architecture design](design.md) for the AWS AI for Bharat Hackathon submission. Implementation and runtime validation are future work.
